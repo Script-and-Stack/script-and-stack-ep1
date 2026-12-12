@@ -2,7 +2,7 @@ import requests
 from bs4 import BeautifulSoup
 
 # Paste your deployed Google Apps Script Web App URL here
-WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbzeKcTxPyOvt0dkekW7YnttZIKJ7Mi4HRsTNX3pWpuaioUQSdZqk5g8A3r31XvZET6b/exec"
+WEBHOOK_URL = "Your Webapp URL here"
 
 def fetch_sample_data():
     """
